@@ -101,6 +101,7 @@ Course certificates completed so far:
 - [Tools of the Trade: Linux and SQL](https://www.coursera.org/account/accomplishments/verify/RIQYCTDW3I48) — Completed October 2026
 - [Assets, Threats, and Vulnerabilities](https://www.coursera.org/account/accomplishments/verify/DGNL0WVTYAWY) — Completed November 2026
 - [Sound the Alarm: Detection and Response](https://coursera.org/share/b1066f6f9b1195bb865da9b90c405844) — Completed November 2026, Grade: 91.68%
+- [Automate Cybersecurity Tasks with Python](https://coursera.org/share/5f7a91175c0e75d42125a9844a785b83) — Completed December 2026, Grade: 86.97%
 
 ### Other Certifications
 - [Linux Foundations and Basic System Administration (Packt)](https://www.coursera.org/account/accomplishments/verify/U8LFFXL2UQ35) — Completed
