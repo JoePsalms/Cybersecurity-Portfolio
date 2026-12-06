@@ -90,6 +90,7 @@ Coming soon...
 ## Projects
 
 - [SQL Log Analysis — Suspicious Login Detection](Projects/SQL-Log-Analysis/README.md) — a self-directed project generating synthetic login data and writing SQL queries to detect brute-force attempts, impossible travel, off-hours activity, and slow credential stuffing.
+- [Automated Port Scanner & Risk Report](Projects/Automated-Port-Scanner-Risk-Report/README.md) — a Python tool wrapping Nmap (via `python-nmap`) that scans a target, classifies each open port against a curated risk ruleset, and generates a self-contained HTML risk report.
 
 ## Certifications
 
