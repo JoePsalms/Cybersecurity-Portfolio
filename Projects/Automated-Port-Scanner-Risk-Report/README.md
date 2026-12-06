@@ -63,22 +63,36 @@ performs real Nmap scans, not a simulation.
 
 ## Sample Output
 
-`sample_report.html` in this folder is generated from **mock scan
-data**, not a real scan — it exists purely to show what the tool's
-output looks like without needing a live target. It demonstrates the
-summary cards and risk table styling against a representative mix of
-ports (SSH, HTTP/S, MySQL, Redis, and an unclassified port).
+Two reports are included in this folder:
 
-## Key Findings (from the mock sample)
+- **`sample_report.html`** — generated from **mock scan data**, not
+  a real scan. It exists to show the tool's output against a varied,
+  representative mix of ports (SSH, HTTP/S, MySQL, Redis, and an
+  unclassified port) without needing a live target.
+- **`my_report.html`** — a **real scan**, run with `python3
+  scanner.py 127.0.0.1 --ports 1-2000` against my own Kali Linux VM.
 
-Sorting findings by risk level surfaces the two ports that actually
-need attention first — in the sample data, an open Redis port
-(flagged `High`, since Redis ships with no authentication by
-default) and an exposed MySQL port (flagged `Medium`) — ahead of the
-standard SSH/HTTP/HTTPS ports, which carry their own lower-priority
-notes. This is the actual point of the tool: an Nmap scan against a
-real host can return dozens of open ports, and manually figuring out
-which ones matter most is exactly the step this automates.
+## Key Findings
+
+**Real scan (`my_report.html`):** An initial scan of ports 1-1000
+against my own VM returned no open ports at all — a genuinely clean
+result, verified independently with `sudo ss -tulnp`, which showed
+the same thing (nothing listening in that range). Widening the scan
+to 1-2000 picked up one open port: **1716** (`tcpwrapped`), almost
+certainly KDE Connect/GSConnect, which Kali's desktop environment
+uses for phone-to-PC syncing. Since 1716 isn't in the hand-curated
+risk ruleset, the tool correctly fell back to flagging it `Info —
+review manually` rather than guessing at a risk level it has no
+real basis for.
+
+**Mock sample (`sample_report.html`):** Sorting findings by risk
+level surfaces the two ports that actually need attention first —
+an open Redis port (flagged `High`, since Redis ships with no
+authentication by default) and an exposed MySQL port (flagged
+`Medium`) — ahead of the standard SSH/HTTP/HTTPS ports. This is the
+actual point of the tool: a real Nmap scan can return dozens of open
+ports, and manually figuring out which ones matter most is exactly
+the step this automates.
 
 ## What I Learned
 
@@ -87,6 +101,13 @@ output" to actually wrapping it in code — using `python-nmap` to get
 structured, parseable scan data instead of raw terminal text, then
 writing logic on top of that data (the risk classification) that a
 plain Nmap scan doesn't give you on its own.
+
+Running it for real also surfaced a good habit: rather than just
+trusting the tool's first result, I cross-checked the "no open
+ports" finding against `sudo ss -tulnp` to confirm it wasn't a bug
+in my own code silently swallowing results. Verifying a security
+tool's output against an independent source before trusting it is a
+habit worth keeping, not just a one-off check for this project.
 
 It also reinforced a security-specific judgment call: a hand-curated
 ruleset is necessarily incomplete, so the tool is explicit about
