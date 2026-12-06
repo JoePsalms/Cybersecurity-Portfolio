@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Log Security Analysis Report</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; background:#f4f6f7; color:#1c2833; margin:0; padding:2rem; }
+  .container { max-width: 960px; margin: 0 auto; background:#fff; border-radius:8px; padding:2rem; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+  h1 { margin-top:0; font-size:1.4rem; }
+  h2 { font-size:1.05rem; margin-top:2rem; border-bottom:2px solid #eaecee; padding-bottom:0.4rem; }
+  .meta { color:#566573; font-size:0.9rem; margin-bottom:1.5rem; }
+  table { width:100%; border-collapse: collapse; margin-top:0.8rem; }
+  th, td { text-align:left; padding:0.55rem 0.8rem; border-bottom:1px solid #eaecee; font-size:0.9rem; vertical-align:top; }
+  th { background:#f8f9f9; text-transform:uppercase; font-size:0.72rem; letter-spacing:0.03em; color:#5d6d7e; }
+  .summary { display:flex; gap:1rem; margin:1.2rem 0; flex-wrap:wrap; }
+  .summary-card { flex:1; min-width:130px; border-radius:6px; padding:0.8rem; color:#fff; text-align:center; }
+  .summary-card .count { font-size:1.6rem; font-weight:700; display:block; }
+  .summary-card .label { font-size:0.75rem; text-transform:uppercase; }
+  .empty { color:#839192; font-style:italic; padding:0.6rem 0; }
+  .footer-note { margin-top:2rem; font-size:0.8rem; color:#839192; border-top:1px solid #eaecee; padding-top:1rem; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Log Security Analysis Report</h1>
+<div class="meta">
+  Log file: <strong>auth.log</strong> &nbsp;|&nbsp;
+  Entries parsed: <strong>43</strong> &nbsp;|&nbsp;
+  Generated: 2026-12-06 15:43:48
+</div>
+<div class="summary"><div class="summary-card" style="background:#c0392b"><span class="count">1</span><span class="label">Brute-Force Sources</span></div><div class="summary-card" style="background:#922b21"><span class="count">1</span><span class="label">Likely Compromises</span></div><div class="summary-card" style="background:#d68910"><span class="count">2</span><span class="label">Off-Hours Logins</span></div><div class="summary-card" style="background:#2471a3"><span class="count">11</span><span class="label">Invalid Usernames</span></div></div><h2>Brute-Force Attempts</h2><table><thead><tr><th>Source IP</th><th>Total Failed Attempts</th><th>First Attempt</th><th>Last Attempt</th></tr></thead><tbody><tr><td>203.0.113.77</td><td>19</td><td>2026-12-06 03:14:02</td><td>2026-12-06 03:15:18</td></tr></tbody></table><h2>Successful Login After Failures (Likely Compromise)</h2><table><thead><tr><th>Source IP</th><th>Username</th><th>Time of Success</th><th>Prior Failures</th></tr></thead><tbody><tr><td>203.0.113.77</td><td>deploy</td><td>2026-12-06 03:15:25</td><td>19</td></tr></tbody></table><h2>Off-Hours Logins</h2><table><thead><tr><th>Username</th><th>Source IP</th><th>Time</th></tr></thead><tbody><tr><td>backup</td><td>10.0.0.8</td><td>2026-12-06 02:47:00</td></tr><tr><td>deploy</td><td>203.0.113.77</td><td>2026-12-06 03:15:25</td></tr></tbody></table><h2>Invalid Username Attempts</h2><table><thead><tr><th>Username Attempted</th><th>Attempt Count</th><th>Distinct Source IPs</th><th>Last Seen</th></tr></thead><tbody><tr><td>root</td><td>4</td><td>3</td><td>2026-12-06 16:25:17</td></tr><tr><td>admin</td><td>3</td><td>2</td><td>2026-12-06 13:43:20</td></tr><tr><td>support</td><td>3</td><td>3</td><td>2026-12-06 16:13:41</td></tr><tr><td>test</td><td>2</td><td>2</td><td>2026-12-06 08:38:40</td></tr><tr><td>oracle</td><td>2</td><td>2</td><td>2026-12-06 10:16:08</td></tr><tr><td>guest</td><td>2</td><td>2</td><td>2026-12-06 11:29:24</td></tr><tr><td>postgres</td><td>2</td><td>2</td><td>2026-12-06 17:10:23</td></tr><tr><td>ubuntu</td><td>2</td><td>2</td><td>2026-12-06 14:47:37</td></tr><tr><td>administrator</td><td>1</td><td>1</td><td>2026-12-06 03:14:44</td></tr><tr><td>finance</td><td>1</td><td>1</td><td>2026-12-06 03:14:48</td></tr><tr><td>jenkins</td><td>1</td><td>1</td><td>2026-12-06 03:14:54</td></tr></tbody></table>
+<div class="footer-note">
+  Thresholds (5+ failed logins from one IP within 2 minutes = brute-force;
+  midnight-6am = off-hours) are simple, configurable heuristics for a
+  first-pass triage, not a substitute for a real SIEM correlation engine.
+</div>
+</div>
+</body>
+</html>
