@@ -94,7 +94,7 @@ Coming soon...
 ## Certifications
 
 ### Google Cybersecurity Professional Certificate — Completed ✅
-All 8 courses completed:
+All 9 courses completed:
 - [Foundations of Cybersecurity](https://www.coursera.org/account/accomplishments/verify/M4MKFTGN0L1M) — Completed June 2026
 - [Play It Safe: Manage Security Risks](https://www.coursera.org/account/accomplishments/verify/H38R99U2XFAZ) — Completed August 2026
 - [Connect and Protect: Networks and Network Security](https://www.coursera.org/account/accomplishments/verify/TLKYM7RWH8VM) — Completed September 2026
@@ -103,6 +103,7 @@ All 8 courses completed:
 - [Sound the Alarm: Detection and Response](https://coursera.org/share/b1066f6f9b1195bb865da9b90c405844) — Completed November 2026, Grade: 91.68%
 - [Automate Cybersecurity Tasks with Python](https://coursera.org/share/5f7a91175c0e75d42125a9844a785b83) — Completed December 2026, Grade: 86.97%
 - [Put It to Work: Prepare for Cybersecurity Jobs](https://coursera.org/share/278a23592516e2d093c68b904b98656a) — Completed December 2026, Grade: 91.50%
+- [Accelerate Your Job Search with AI](https://coursera.org/share/8d57a48709178fa8a27efa9fbfe81e3f) — Completed December 2026
 
 ### Other Certifications
 - [Linux Foundations and Basic System Administration (Packt)](https://www.coursera.org/account/accomplishments/verify/U8LFFXL2UQ35) — Completed
@@ -111,7 +112,7 @@ All 8 courses completed:
 
 ### Completed
 - Linux Foundations and Basic System Administration
-- Google Cybersecurity Professional Certificate (all 8 courses)
+- Google Cybersecurity Professional Certificate (all 9 courses)
 
 ### Next
 - Network Reconnaissance
