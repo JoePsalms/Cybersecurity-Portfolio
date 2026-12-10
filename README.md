@@ -2,8 +2,10 @@
 
 Welcome to my cybersecurity portfolio.
 
-I'm a Computer Science student currently developing my skills in
-cybersecurity and penetration testing.
+I'm a Computer Science student building practical skills in cybersecurity
+and penetration testing. I hold the Google Cybersecurity Professional
+Certificate (9 courses) and apply what I learn through hands-on labs
+(PortSwigger, Hack The Box) and self-directed Python security projects.
 
 ## About Me
 
