@@ -2,11 +2,18 @@
 
 Welcome to my cybersecurity portfolio.
 
-I'm a Computer Science student building practical skills in cybersecurity
-and penetration testing. I hold the Google Cybersecurity Professional
-Certificate (9 courses) and apply what I learn through hands-on labs
-(PortSwigger, Hack The Box) and self-directed Python security projects.
+I'm a 3rd-year Computer Science student at the University of Energy and Natural Resources, building practical skills in cybersecurity and penetration testing.
 
+I recently completed the Google Cybersecurity Professional Certificate (all 9 courses), gaining hands-on experience in security risk management, network security, Linux, SQL, vulnerability assessment, and incident detection and response.
+
+Alongside the certificate, I apply what I learn through hands-on practice:
+🔍 Solving SQL injection labs on PortSwigger's Web Security Academy
+🎯 Working through network enumeration challenges on Hack The Box
+🐍 Building my own Python security tools — including an automated Nmap-based port scanner with risk-rated reporting, and a log file analyzer that detects brute-force attacks and suspicious logins
+
+I'm currently deepening my skills in web application security and Python security automation, with the goal of building a career in cybersecurity and penetration testing.
+
+Open to connecting with others in cybersecurity, and to entry-level or internship opportunities in the field.
 ## About Me
 
 - 🎓 Computer Science Student
