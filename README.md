@@ -105,6 +105,8 @@ All 9 courses completed:
 - [Put It to Work: Prepare for Cybersecurity Jobs](https://coursera.org/share/278a23592516e2d093c68b904b98656a) — Completed December 2026, Grade: 91.50%
 - [Accelerate Your Job Search with AI](https://coursera.org/share/8d57a48709178fa8a27efa9fbfe81e3f) — Completed December 2026
 
+**Credential badge:** [Verify on Credly](https://www.credly.com/badges/5937d059-b41b-490a-be1c-e0ffbf498792/public_url)
+
 ### Other Certifications
 - [Linux Foundations and Basic System Administration (Packt)](https://www.coursera.org/account/accomplishments/verify/U8LFFXL2UQ35) — Completed
 
