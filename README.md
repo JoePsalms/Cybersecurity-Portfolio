@@ -83,6 +83,7 @@ Coming soon...
 ### Hack The Box
 - [Nmap Service Enumeration](Labs/Hack-The-Box/Nmap-Service-Enumeration/README.md)
 - [Nmap — Firewall and IDS/IPS Evasion (Hard)](Labs/Hack-The-Box/Nmap-Firewall-IDS-IPS-Evasion/README.md)
+- [SQL Injection Module](Labs/Hack-The-Box/SQL-Injection-Module/README.md) — *in progress*
 
 ### PortSwigger Web Security Academy
 *8 labs completed*
