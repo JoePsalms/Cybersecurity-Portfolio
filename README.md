@@ -1,6 +1,7 @@
 # Cybersecurity Portfolio
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joseph%20Oduro%20Twum-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-oduro-twum-794029306)
+[![Credly](https://img.shields.io/badge/Credly-Google%20Cybersecurity%20Certificate-FF6B00?style=flat&logo=credly&logoColor=white)](https://www.credly.com/badges/5937d059-b41b-490a-be1c-e0ffbf498792/public_url)
 
 Welcome to my cybersecurity portfolio.
 
