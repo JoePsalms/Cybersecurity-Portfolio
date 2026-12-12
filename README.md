@@ -1,5 +1,7 @@
 # Cybersecurity Portfolio
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joseph%20Oduro%20Twum-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-oduro-twum-794029306)
+
 Welcome to my cybersecurity portfolio.
 
 I'm a 3rd-year Computer Science student at the University of Energy and Natural Resources, building practical skills in cybersecurity and penetration testing.
