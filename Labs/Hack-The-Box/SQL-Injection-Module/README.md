@@ -64,6 +64,28 @@ SELECT last_name FROM employees WHERE first_name LIKE 'Bar%' AND hire_date = '19
 
 **Answer:** `Mitchel`
 
+### 4. In the 'titles' table, what is the number of records WHERE the employee number is greater than 10000 OR their title does NOT contain 'engineer'?
+
+Since this question involved a new, unfamiliar table, the columns were
+checked first before writing the real query:
+
+```sql
+SELECT * FROM titles;          -- confirm column names (emp_no, title, ...)
+SELECT * FROM titles WHERE emp_no > 10000 OR title != 'engineer';
+```
+
+**Answer:** `654`
+
+> Note: the question's wording ("does NOT contain") suggests a substring
+> match (`NOT LIKE '%engineer%'`), while the query above uses an exact
+> inequality (`!=`). The lab validated `654` as correct, which means every
+> non-matching title in this dataset is either exactly `'engineer'` or
+> entirely unrelated to it — there are no compound titles like "Senior
+> Engineer" in this particular table. Worth remembering as a general
+> principle for future labs, though: "contains" and "equals" aren't always
+> interchangeable, so it's worth testing both forms against the actual data
+> if a `!=`/`LIKE` choice is ever unclear.
+
 ## What I Learned
 
 - A client-side TLS/SSL error isn't always about credentials — it can simply
