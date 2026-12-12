@@ -53,6 +53,17 @@ SELECT * FROM departments WHERE dept_name = 'Development';
 
 **Answer:** `d005`
 
+### 3. What is the last name of the employee whose first name starts with "Bar" AND who was hired on 1990-01-01?
+
+This combines a pattern match (`LIKE` with a wildcard) and an exact-value
+filter in a single `WHERE` clause:
+
+```sql
+SELECT last_name FROM employees WHERE first_name LIKE 'Bar%' AND hire_date = '1990-01-01';
+```
+
+**Answer:** `Mitchel`
+
 ## What I Learned
 
 - A client-side TLS/SSL error isn't always about credentials — it can simply
