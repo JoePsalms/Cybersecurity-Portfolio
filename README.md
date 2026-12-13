@@ -89,7 +89,7 @@ Coming soon...
 - [SQL Injection Module](Labs/Hack-The-Box/SQL-Injection-Module/README.md) — *in progress*
 
 ### PortSwigger Web Security Academy
-*8 labs completed*
+*9 labs completed*
 - [SQL Injection — Retrieving Hidden Data (Apprentice)](Labs/PortSwigger-Web-Security-Academy/SQL-Injection-Retrieving-Hidden-Data/README.md)
 - [SQL Injection — Login Bypass (Apprentice)](Labs/PortSwigger-Web-Security-Academy/SQL-Injection-Login-Bypass/README.md)
 - [SQL Injection UNION Attack — Determining the Number of Columns (Apprentice)](Labs/PortSwigger-Web-Security-Academy/SQL-Injection-UNION-Column-Count/README.md)
@@ -98,6 +98,7 @@ Coming soon...
 - [SQL Injection UNION Attack — Retrieving Multiple Values in a Single Column (Apprentice)](Labs/PortSwigger-Web-Security-Academy/SQL-Injection-UNION-Multiple-Values-Single-Column/README.md)
 - [SQL Injection Attack — Listing the Database Contents on Non-Oracle Databases (Practitioner)](Labs/PortSwigger-Web-Security-Academy/SQL-Injection-Listing-Database-Contents-Non-Oracle/README.md)
 - [Blind SQL Injection with Conditional Responses (Apprentice)](Labs/PortSwigger-Web-Security-Academy/Blind-SQL-Injection-Conditional-Responses/README.md)
+- [Blind SQL Injection with Conditional Errors (Practitioner)](Labs/PortSwigger-Web-Security-Academy/Blind-SQL-Injection-Conditional-Errors/README.md)
 
 ## Projects
 
