@@ -126,11 +126,17 @@ All 9 courses completed:
 ### Other Certifications
 - [Linux Foundations and Basic System Administration (Packt)](https://www.coursera.org/account/accomplishments/verify/U8LFFXL2UQ35) — Completed
 
+### CompTIA Security+ (SY0-801 / V8) — 🟡 In Progress
+- [Study tracker](Certifications/CompTIA-SecurityPlus-SY0-801/README.md) — full objectives checklist, updated as I go
+
 ## Learning Journey
 
 ### Completed
 - Linux Foundations and Basic System Administration
 - Google Cybersecurity Professional Certificate (all 9 courses)
+
+### In Progress
+- CompTIA Security+ (SY0-801 / V8)
 
 ### Next
 - Network Reconnaissance
